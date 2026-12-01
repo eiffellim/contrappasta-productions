@@ -864,10 +864,6 @@ div[id] {
 
 /* VOICE CAST */
 
-.voicecast-char {
-    display: flex;
-}
-
 .profile-links img.mic-icon {
     width: auto;
     height: 23px;
@@ -876,14 +872,14 @@ div[id] {
 
 /* LICENSED MUSIC */
 
-.licensed-music h4 {
+#team-licensedmusic h4 {
     font-family: "Arial Rounded MT Bold", "Helvetica Rounded", Arial, sans-serif;
     font-size: 30px;
     font-weight: 300;
     margin: 0 0 15px 0;
 }
 
-.licensed-music img {
+#team-licensedmusic img {
     width: 320px;
     margin: 18px 0 60px 0;
 }
