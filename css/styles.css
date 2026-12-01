@@ -888,6 +888,18 @@ div[id] {
     margin: 18px 0 60px 0;
 }
 
+/* ACTIVE NAVIGATION ICON */
+.teamnav-item.is-active > .teamnav-icon,
+.teamnav-subitem.is-active > .teamnav-icon {
+    opacity: 1 !important;
+    transform: translateX(0) !important;
+}
+
+.teamnav-item.is-active > .teamnav-label,
+.teamnav-subitem.is-active > .teamnav-label {
+    transform: translateX(36px);
+}
+
 
 /* FOOTER */
 
