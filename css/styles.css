@@ -560,7 +560,7 @@ li {
 }
 
 :root {
-    --navbar-h: 80px;
+    --navbar-h: 100px;
 }
 
 .team-nav {
@@ -576,7 +576,7 @@ li {
     overflow-y: auto;
     overscroll-behavior: contain;
     scrollbar-width: none;
-    margin-top: 175px;
+    margin-top: 360px;
 }
 
 
