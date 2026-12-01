@@ -25,8 +25,8 @@ main {
 }
 
 h1 {
-    font-family: "arial-rounded-mt-pro", sans-serif;
-    font-weight: 700;
+    font-family: "Nunito", sans-serif, sans-serif;
+    font-weight: 800;
     font-size: 50px;
     margin-top: 155px;
     text-align: center;
@@ -34,7 +34,7 @@ h1 {
 }
 
 h2 {
-    font-family: "Arial Rounded MT Bold", "Helvetica Rounded", Arial, sans-serif;
+    font-family: "Nunito", sans-serif;
     font-size: 35px;
     font-weight: 800;
     margin: 0;
@@ -215,9 +215,9 @@ li {
 }
 
 .header-button {
-    font-family: "Arial Rounded MT Bold", "Helvetica Rounded", Arial, sans-serif;
+    font-family: "Nunito", sans-serif;
     font-size: 25px;
-    font-weight: 100;
+    font-weight: 800;
     padding: 25px 60px;
     border-radius: 10px;
     border: solid 2px #FCFAF6;
@@ -426,9 +426,9 @@ li {
 }
 
 .meettheteam-text button {
-    font-family: "Arial Rounded MT Bold", sans-serif;
+    font-family: "Nunito", sans-serif;
     font-size: 35px;
-    font-weight: 100;
+    font-weight: 800;
     padding: 20px 50px;
     border-radius: 10px;
     border: solid 2px #FCFAF6;
@@ -592,7 +592,7 @@ li {
     padding: 10px 0;
     color: #121113;
     text-decoration: none;
-    font-family: "Arial Rounded MT Bold", sans-serif;
+    font-family: "Nunito", sans-serif;
     font-size: 16px;
 }
 
@@ -730,7 +730,7 @@ li {
 
 
 .team-categories h4 {
-    font-family: "Arial Rounded MT Bold", sans-serif;
+    font-family: "Nunito", sans-serif;
     font-size: 16px;
 }
 
@@ -776,7 +776,7 @@ div[id] {
 
 .panel-heading {
     font-size: 30px;
-    font-family: "Arial Rounded MT Bold", sans-serif;
+    font-family: "Nunito", sans-serif;
     display: flex;
     align-items: center;
     gap: 30px;
@@ -793,8 +793,8 @@ div[id] {
 
 .team-panel h3 {
     font-size: 25px;
-    font-family: "Arial Rounded MT Bold", sans-serif;
-    font-weight: 300;
+    font-family: "Nunito", sans-serif;
+    font-weight: 700;
     margin-bottom: 20px;
 }
 
@@ -872,9 +872,9 @@ div[id] {
 /* LICENSED MUSIC */
 
 #team-licensedmusic h4 {
-    font-family: "Arial Rounded MT Bold", "Helvetica Rounded", Arial, sans-serif;
+    font-family: "Nunito", sans-serif;
     font-size: 30px;
-    font-weight: 300;
+    font-weight: 750;
     margin: 0 0 15px 0;
 }
 
@@ -938,8 +938,8 @@ div[id] {
 .gallery-hovertext {
     color: #FCFAF6;
     font-size: 45px;
-    font-family: "Arial Rounded MT Bold", "Helvetica Rounded", Arial, sans-serif;
-    font-weight: 500;
+    font-family: "Nunito", sans-serif;
+    font-weight: 700;
     text-decoration: none;
     text-align: center;
     transition: color 0.3s ease;
@@ -968,9 +968,9 @@ footer p {
 }
 
 footer h3 {
-    font-family: "Arial Rounded MT Bold", sans-serif;
+    font-family: "Nunito", sans-serif;
     font-size: 20px;
-    font-weight: 600;
+    font-weight: 800;
     color: #FCFAF6;
 
 }
