@@ -1,7 +1,7 @@
 
 function showPage(pageName, clickedLink) {
-    const pages = document.querySelectorAll('.chardesign-page');
-    const links = document.querySelectorAll('.chardesign-nav a');
+    const pages = document.querySelectorAll('.gallery-page');
+    const links = document.querySelectorAll('.gallery-nav a');
 
     // Hide all gallery pages
     pages.forEach(page => {
@@ -21,4 +21,4 @@ function showPage(pageName, clickedLink) {
 }
 
 // Show EVE by default
-showPage('chardesign-eve', document.querySelector('.chardesign-nav a'));
+showPage('gallery-default', document.querySelector('.gallery-nav a'));
