@@ -946,6 +946,15 @@ div[id] {
     transition: color 0.3s ease;
 }
 
+.gallery-h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    text-align: center;
+    width: 800px;
+    margin: auto;
+    color: #ADA6A1;
+}
 
 
 
