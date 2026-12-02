@@ -956,6 +956,63 @@ div[id] {
     color: #ADA6A1;
 }
 
+.chardesign-content {
+    margin-bottom: 500px;
+}
+
+/* CHAR DESIGN */
+
+.chardesign-nav {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 60px;
+    margin: 80px 0;
+}
+
+.chardesign-nav a {
+    font-family: "Nunito", sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+}
+
+.chardesign-nav a.active {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.chardesign-page {
+    display: none;
+    mix-blend-mode: multiply;
+}
+
+.chardesign-page.active {
+    display: block;
+}
+
+.chardesign-page img {
+    display: block;
+    margin: auto;
+}
+
+.chardesign-page p {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 30px 110px;
+}
+
+.chardesignimg-flex {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.chardesignimg-flex img{
+    margin: 0;
+}
+
+
+
 
 
 /* FOOTER */
