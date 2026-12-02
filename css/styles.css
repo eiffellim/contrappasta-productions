@@ -956,13 +956,21 @@ div[id] {
     color: #ADA6A1;
 }
 
+.gallery-h3 {
+    font-family: "Nunito", sans-serif;
+    font-size: 50px;
+    font-weight: 700;
+    text-align: center;
+    margin: 100px 0 30px 0;
+}
+
 .chardesign-content {
     margin-bottom: 500px;
 }
 
 /* CHAR DESIGN */
 
-.chardesign-nav {
+.gallery-nav {
     display: flex;
     text-align: center;
     justify-content: center;
@@ -970,45 +978,49 @@ div[id] {
     margin: 80px 0;
 }
 
-.chardesign-nav a {
+.gallery-nav a {
     font-family: "Nunito", sans-serif;
     font-weight: 700;
     font-size: 30px;
 }
 
-.chardesign-nav a.active {
+.gallery-nav a.active {
     text-decoration: underline;
     text-underline-offset: 5px;
 }
 
-.chardesign-page {
+.gallery-page {
     display: none;
     mix-blend-mode: multiply;
 }
 
-.chardesign-page.active {
+.gallery-page.active {
     display: block;
 }
 
-.chardesign-page img {
+.gallery-page img {
     display: block;
     margin: auto;
 }
 
-.chardesign-page p {
+.gallery-page p {
     font-size: 16px;
     font-weight: 500;
     margin: 30px 110px;
 }
 
-.chardesignimg-flex {
+.gallery-flex {
     display: flex;
     justify-content: center;
     gap: 10px;
 }
 
-.chardesignimg-flex img{
+.gallery-flex img{
     margin: 0;
+}
+
+.chardesign-mcslineup {
+    width: 100%;
 }
 
 
