@@ -29,10 +29,10 @@
     <script src="https://kit.fontawesome.com/9ea3e41a62.js" crossorigin="anonymous"></script>
 
     <!-- JS -->
-    <!-- FADE IN -->
+    <!-- GALLERY FADE IN -->
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-    <script defer src="js/gsapFadeIn.js"></script>
+    <script defer src="js/galleryGsapFadeIn.js"></script>
     <!-- COPY TEXT -->
     <script defer src="js/copytext.js"></script>
     <!-- TEAM NAV JS -->
@@ -71,44 +71,54 @@
 
     <main>
         
-        <h1>CHARACTER DESIGN</h1>
+        <div class="fadeIn">
+            <h1>CHARACTER DESIGN</h1>
+        </div>
 
 
-        <h2 class="gallery-h2">The Official Character designs displayed below are <strong>not</strong> for AI-Generative Use. Reposting, Editing or Sharing these images on different platforms will not be tolerated unless given explicit permission/prior discussion. Failure to comply with these copyright terms will be put into legal action (i.e. Theft of Intellectual Property and more). <br><br> For any inquiries on this matter, please reach out to us at contrappasta.productions@gmail.com</h2>
+        <div class="fadeIn">
+            <h2 class="gallery-h2">The Official Character designs displayed below are <strong>not</strong> for AI-Generative Use. Reposting, Editing or Sharing these images on different platforms will not be tolerated unless given explicit permission/prior discussion. Failure to comply with these copyright terms will be put into legal action (i.e. Theft of Intellectual Property and more). <br><br> For any inquiries on this matter, please reach out to us at contrappasta.productions@gmail.com</h2>
+        </div>
 
-        <div class="gallery-nav">
-            <a href="#" onclick="showPage('gallery-default', this)">EVE</a>
-            <a href="#" onclick="showPage('chardesign-connor', this)">CONNOR</a>
-            <a href="#" onclick="showPage('chardesign-lianne', this)">LIANNE</a>
-            <a href="#" onclick="showPage('chardesign-crowds', this)">CROWDS</a>
+        <div class="fadeIn">
+            <div class="gallery-nav">
+                <a href="#" onclick="showPage('gallery-default', this)">EVE</a>
+                <a href="#" onclick="showPage('chardesign-connor', this)">CONNOR</a>
+                <a href="#" onclick="showPage('chardesign-lianne', this)">LIANNE</a>
+                <a href="#" onclick="showPage('chardesign-crowds', this)">CROWDS</a>
+            </div>
         </div>
         
         <div class="chardesign-content">
 
             <!-- EVE -->
             <div id="gallery-default" class="gallery-page">
-                <img src="img/char-design/eve-hair-1.png" alt="">
-                <img src="img/char-design/eve-hair-cleaned.png" alt="">
+                <div class="fadeIn"><img src="img/char-design/eve-hair-1.png" alt=""></div>
+                <div class="fadeIn"><img src="img/char-design/eve-hair-cleaned.png" alt=""></div>
                 
-                <div class="gallery-flex">
-                    <img src="img/char-design/eve-expressions-2-1.png" alt="">
-                    <img src="img/char-design/eve-expressions-3.png" alt="">
+                <div class="fadeIn">
+                    <div class="gallery-flex">
+                        <img src="img/char-design/eve-expressions-2-1.png" alt="">
+                        <img src="img/char-design/eve-expressions-3.png" alt="">
+                    </div>
                 </div>
 
-                <div class="gallery-flex">
-                    <img src="img/char-design/eve-base-2.png" alt="">
-                    <img src="img/char-design/eve-final-base-1.png" alt="">
+                <div class="fadeIn">
+                    <div class="gallery-flex">
+                        <img src="img/char-design/eve-base-2.png" alt="">
+                        <img src="img/char-design/eve-final-base-1.png" alt="">
+                    </div>
                 </div>
 
-                <img src="img/char-design/eve-cleaned-8.png" alt="">
-                <img src="img/char-design/eve-cleaned-2-1.png" alt="">
-                <img src="img/char-design/eve-cleaned-3-1.png" alt="">
-                <img src="img/char-design/eve-cleaned-4-1.png" alt="">
-                <img src="img/char-design/eve-cleaned-5-1.png" alt="">
-                <img src="img/char-design/eve-cleaned-6-1.png" alt="">
-                <img src="img/char-design/eve-cleaned-7-1.png" alt="">
+                <div class="fadeIn"><img src="img/char-design/eve-cleaned-8.png" alt=""></div>
+                <div class="fadeIn"><img src="img/char-design/eve-cleaned-2-1.png" alt=""></div>
+                <div class="fadeIn"><img src="img/char-design/eve-cleaned-3-1.png" alt=""></div>
+                <div class="fadeIn"><img src="img/char-design/eve-cleaned-4-1.png" alt=""></div>
+                <div class="fadeIn"><img src="img/char-design/eve-cleaned-5-1.png" alt=""></div>
+                <div class="fadeIn"><img src="img/char-design/eve-cleaned-6-1.png" alt=""></div>
+                <div class="fadeIn"><img src="img/char-design/eve-cleaned-7-1.png" alt=""></div>
                 
-                <p>
+                <p class="fadeIn">
                     Character Designs by EllaMei Zaelani <br>
                     Character Design Assistance by Karl Carlos, Alexa Ingram
                 </p>
@@ -117,22 +127,24 @@
 
             <!-- CONNOR -->
             <div id="chardesign-connor" class="gallery-page">
-                <img src="img/char-design/connor-expressions-1.png" alt="">
+                <div class="fadeIn"><img src="img/char-design/connor-expressions-1.png" alt=""></div>
                 
-                <div class="gallery-flex">
-                    <img src="img/char-design/connor-base-1.png" alt="">
-                    <img src="img/char-design/connor-final-base-1.png" alt="">
+                <div class="fadeIn">
+                    <div class="gallery-flex">
+                        <img src="img/char-design/connor-base-1.png" alt="">
+                        <img src="img/char-design/connor-final-base-1.png" alt="">
+                    </div>
                 </div>
 
-                <img src="img/char-design/connor-final-1.png" alt="">
-                <img src="img/char-design/connor-cleaned-2-1.png" alt="">
-                <img src="img/char-design/connor-cleaned-3-1.png" alt="">
-                <img src="img/char-design/connor-cleaned-4-1.png" alt="">
-                <img src="img/char-design/connor-cleaned-5-1.png" alt="">
-                <img src="img/char-design/connor-cleaned-6-1.png" alt="">
-                <img src="img/char-design/connor-cleaned-7-1.png" alt="">
+                <div class="fadeIn"><img src="img/char-design/connor-final-1.png" alt=""></div>
+                <div class="fadeIn"><img src="img/char-design/connor-cleaned-2-1.png" alt=""></div>
+                <div class="fadeIn"><img src="img/char-design/connor-cleaned-3-1.png" alt=""></div>
+                <div class="fadeIn"><img src="img/char-design/connor-cleaned-4-1.png" alt=""></div>
+                <div class="fadeIn"><img src="img/char-design/connor-cleaned-5-1.png" alt=""></div>
+                <div class="fadeIn"><img src="img/char-design/connor-cleaned-6-1.png" alt=""></div>
+                <div class="fadeIn"><img src="img/char-design/connor-cleaned-7-1.png" alt=""></div>
 
-                <p>
+                <p class="fadeIn">
                     Character Designs by EllaMei Zaelani <br>
                     Character Design Assistance by Karl Carlos, Alexa Ingram
                 </p>
@@ -141,14 +153,14 @@
 
             <!-- LIANNE -->
             <div id="chardesign-lianne" class="gallery-page">
-                <img src="img/char-design/lianne-hair-1.png" alt="">
-                <img src="img/char-design/lianne-hair-cleaned-1.png" alt="">
-                <img src="img/char-design/lianne-expressions-1.png" alt="">
-                <img src="img/char-design/lianne-final-base-1.png" alt="">
-                <img src="img/char-design/lianne-cleaned-2-1.png" alt="">
-                <img src="img/char-design/lianne-cleaned-3-1.png" alt="">
+                <div class="fadeIn"><img src="img/char-design/lianne-hair-1.png" alt=""></div>
+                <div class="fadeIn"><img src="img/char-design/lianne-hair-cleaned-1.png" alt=""></div>
+                <div class="fadeIn"><img src="img/char-design/lianne-expressions-1.png" alt=""></div>
+                <div class="fadeIn"><img src="img/char-design/lianne-final-base-1.png" alt=""></div>
+                <div class="fadeIn"><img src="img/char-design/lianne-cleaned-2-1.png" alt=""></div>
+                <div class="fadeIn"><img src="img/char-design/lianne-cleaned-3-1.png" alt=""></div>
 
-                <p>
+                <p class="fadeIn">
                     Character Designs by EllaMei Zaelani <br>
                     Character Design Assistance by Karl Carlos, Alexa Ingram
                 </p>
@@ -156,32 +168,36 @@
             </div>
 
             <div id="chardesign-crowds" class="gallery-page">
-                <img src="img/char-design/chardesign-mcslineup.png" alt="" class="chardesign-mcslineup">
+                <div class="fadeIn"><img src="img/char-design/chardesign-mcslineup.png" alt="" class="chardesign-mcslineup"></div>
 
-                <h3 class="gallery-h3">EASTER EGG TEAM</h3>
-
-                <div>
-                    <img src="img/char-design/chardes-mei.png" alt="">
-                    <img src="img/char-design/chardes-kaylin.png" alt="">
-                    <img src="img/char-design/chardes-maya.png" alt="">
-                    <img src="img/char-design/chardes-karl.png" alt="">
-                    <img src="img/char-design/chardes-coda.png" alt="">
-                    <img src="img/char-design/chardes-karen.png" alt="">
-                    <img src="img/char-design/chardes-alexa.png" alt="">
+                <div class="fadeIn">
+                    <h3 class="gallery-h3">EASTER EGG TEAM</h3>
                 </div>
 
-                <h3 class="gallery-h3">EASTER EGG INSTRUCTERS</h3>
-
                 <div>
-                    <img src="img/char-design/chardes-mike.png" alt="">
-                    <img src="img/char-design/chardes-don.png" alt="">
-                    <img src="img/char-design/chardes-andy.png" alt="">
-                    <img src="img/char-design/chardes-hillary.png" alt="">
-                    <img src="img/char-design/chardes-glenn.png" alt="">
-                    <img src="img/char-design/chardes-juan.png" alt="">
+                    <div class="fadeIn"><img src="img/char-design/chardes-mei.png" alt=""></div>
+                    <div class="fadeIn"><img src="img/char-design/chardes-kaylin.png" alt=""></div>
+                    <div class="fadeIn"><img src="img/char-design/chardes-maya.png" alt=""></div>
+                    <div class="fadeIn"><img src="img/char-design/chardes-karl.png" alt=""></div>
+                    <div class="fadeIn"><img src="img/char-design/chardes-coda.png" alt=""></div>
+                    <div class="fadeIn"><img src="img/char-design/chardes-karen.png" alt=""></div>
+                    <div class="fadeIn"><img src="img/char-design/chardes-alexa.png" alt=""></div>
                 </div>
 
-                <p>
+                <div class="fadeIn">
+                    <h3 class="gallery-h3">EASTER EGG INSTRUCTERS</h3>
+                </div>
+
+                <div>
+                    <div class="fadeIn"><img src="img/char-design/chardes-mike.png" alt=""></div>
+                    <div class="fadeIn"><img src="img/char-design/chardes-don.png" alt=""></div>
+                    <div class="fadeIn"><img src="img/char-design/chardes-andy.png" alt=""></div>
+                    <div class="fadeIn"><img src="img/char-design/chardes-hillary.png" alt=""></div>
+                    <div class="fadeIn"><img src="img/char-design/chardes-glenn.png" alt=""></div>
+                    <div class="fadeIn"><img src="img/char-design/chardes-juan.png" alt=""></div>
+                </div>
+
+                <p class="fadeIn">
                     Character Designs by EllaMei Zaelani <br>
                     Character Design Assistance by Karst Kim, Karl Carlos, Karen Luk, Coda Ho, Alexa Ingram
                 </p>

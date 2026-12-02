@@ -1,24 +1,46 @@
 
-function showPage(pageName, clickedLink) {
-    const pages = document.querySelectorAll('.gallery-page');
-    const links = document.querySelectorAll('.gallery-nav a');
+document.addEventListener("DOMContentLoaded", () => {
 
-    // Hide all gallery pages
-    pages.forEach(page => {
-        page.classList.remove('active');
-    });
+    gsap.registerPlugin(ScrollTrigger);
 
-    // Remove active class from all navigation links
-    links.forEach(link => {
-        link.classList.remove('active');
-    });
+    function showPage(pageName, clickedLink) {
 
-    // Show the selected gallery page
-    document.getElementById(pageName).classList.add('active');
+        const pages = document.querySelectorAll(".gallery-page");
+        const links = document.querySelectorAll(".gallery-nav a");
 
-    // Underline the selected navigation link
-    clickedLink.classList.add('active');
-}
+        // Hide all gallery pages
+        pages.forEach(page => {
+            page.classList.remove("active");
+        });
 
-// Show EVE by default
-showPage('gallery-default', document.querySelector('.gallery-nav a'));
+        // Remove active navigation links
+        links.forEach(link => {
+            link.classList.remove("active");
+        });
+
+        const selectedPage = document.getElementById(pageName);
+
+        // Prepare animations before displaying page
+        window.prepareFadeIns(selectedPage);
+
+        // Display selected page
+        selectedPage.classList.add("active");
+
+        // Activate navigation link
+        clickedLink.classList.add("active");
+
+        // Refresh ScrollTrigger
+        ScrollTrigger.refresh();
+
+    }
+
+    // Make function available to HTML onclick
+    window.showPage = showPage;
+
+    // Show EVE by default
+    showPage(
+        "gallery-default",
+        document.querySelector(".gallery-nav a")
+    );
+
+});
