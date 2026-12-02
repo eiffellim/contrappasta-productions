@@ -1,46 +1,92 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    gsap.registerPlugin(ScrollTrigger);
+    // MAIN GALLERY NAVIGATION
+    window.showPage = function(pageName, clickedLink) {
 
-    function showPage(pageName, clickedLink) {
+        const pages = document.querySelectorAll(
+            ".concpetdes-content > .gallery-page"
+        );
 
-        const pages = document.querySelectorAll(".gallery-page");
-        const links = document.querySelectorAll(".gallery-nav a");
+        const links = document.querySelectorAll(
+            ".gallery-nav a"
+        );
 
-        // Hide all gallery pages
+        // Hide all main pages
         pages.forEach(page => {
             page.classList.remove("active");
         });
 
-        // Remove active navigation links
+        // Reset main navigation
         links.forEach(link => {
             link.classList.remove("active");
         });
 
         const selectedPage = document.getElementById(pageName);
 
-        // Prepare animations before displaying page
-        window.prepareFadeIns(selectedPage);
+        if (!selectedPage) return;
 
-        // Display selected page
+        // Show selected main page
         selectedPage.classList.add("active");
 
-        // Activate navigation link
-        clickedLink.classList.add("active");
+        if (clickedLink) {
+            clickedLink.classList.add("active");
+        }
 
-        // Refresh ScrollTrigger
-        ScrollTrigger.refresh();
+        if (window.ScrollTrigger) {
+            ScrollTrigger.refresh();
+        }
+    };
 
-    }
 
-    // Make function available to HTML onclick
-    window.showPage = showPage;
+    // CHARACTER SUB-NAVIGATION
+    window.showCharacter = function(pageName, clickedLink) {
 
-    // Show EVE by default
+        const characterPages = document.querySelectorAll(
+            "#gallery-default .character-page"
+        );
+
+        const characterLinks = document.querySelectorAll(
+            ".concept-charnav a"
+        );
+
+        // Hide all character content
+        characterPages.forEach(page => {
+            page.classList.remove("active");
+        });
+
+        // Reset character navigation
+        characterLinks.forEach(link => {
+            link.classList.remove("active");
+        });
+
+        const selectedCharacter = document.getElementById(pageName);
+
+        if (!selectedCharacter) return;
+
+        // Show selected character
+        selectedCharacter.classList.add("active");
+
+        if (clickedLink) {
+            clickedLink.classList.add("active");
+        }
+
+        if (window.ScrollTrigger) {
+            ScrollTrigger.refresh();
+        }
+    };
+
+
+    // DEFAULT MAIN PAGE: CHARACTERS
     showPage(
         "gallery-default",
         document.querySelector(".gallery-nav a")
+    );
+
+    // DEFAULT CHARACTER: EVE
+    showCharacter(
+        "concept-eve",
+        document.querySelector(".concept-charnav a")
     );
 
 });
