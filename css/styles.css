@@ -927,8 +927,15 @@ div[id] {
 
 /* GALLERY */
 
-.gallery-thumnail {
+.gallery-thumbnail {
     margin-bottom: 500px;
+}
+
+.gallerythumbnailsection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 23px;
 }
 
 
@@ -981,7 +988,7 @@ div[id] {
     text-align: center;
     width: 800px;
     margin: auto;
-    color: #ADA6A1;
+    color: #746856;
 }
 
 .gallery-h3 {
@@ -1025,7 +1032,7 @@ div[id] {
 
 .gallery-nav a.active, .concept-charnav a.active {
     text-decoration: underline;
-    text-underline-offset: 5px;
+    text-underline-offset: 10px;
 }
 
 .gallery-page {
@@ -1085,8 +1092,13 @@ div[id] {
     display: block;
 }
 
-#concept-eve img {
+.concept-charnav-content img {
     margin-bottom: 50px;
+}
+
+.design-cred {
+    font-weight: 500;
+    color: #746856;
 }
 
 
