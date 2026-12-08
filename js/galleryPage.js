@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
     window.showPage = function(pageName, clickedLink) {
 
         const pages = document.querySelectorAll(
-            ".concpetdes-content > .gallery-page"
+            ".gallery-content > .gallery-page"
         );
 
         const links = document.querySelectorAll(
