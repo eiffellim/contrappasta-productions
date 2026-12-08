@@ -135,7 +135,7 @@ nav{
 }
 
 .nav-li:hover {
-    border-color: #121113;
+    border-color: rgb(18, 17, 19, 0.3);
 
 }
 
@@ -513,6 +513,7 @@ li {
 .getintouch p:hover {
     text-decoration: underline;
     text-underline-offset: 2px;
+    text-decoration-color: #121113;
 }
 
 .getintouch-title {
@@ -550,6 +551,7 @@ li {
 .copy-wrapper:hover p {
     text-decoration: underline;
     text-underline-offset: 3px;
+    text-decoration-color: #121113;
 }
 
 .copy-wrapper .copy-icon {
@@ -661,7 +663,23 @@ li {
     display: flex;
     align-items: center;
     gap: 10px;
-  }
+}
+
+.teamnav-link span::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 1px;
+    background-color: currentColor;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.teamnav-link span:hover::after {
+    opacity: 1;
+}
   
 
 .teamnav-sub {
@@ -688,9 +706,31 @@ li {
     transform: rotate(90deg);
 }
 
-.teamnav-link:hover > .teamnav-label, .teamnav-dropdown.is-open > .teamnav-link .teamnav-label {
-    text-decoration: underline;
-    text-underline-offset: 10px;
+.teamnav-link .teamnav-label {
+    position: relative;
+    display: inline-block;
+}
+
+.teamnav-link .teamnav-label::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4.5px;
+    width: 100%;
+    height: 2px;
+    background-color: #121113;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* Show underline on hover */
+.teamnav-link:hover .teamnav-label::after {
+    opacity: 1;
+}
+
+/* Keep underline visible while dropdown is open */
+.teamnav-dropdown.is-open > .teamnav-link .teamnav-label::after {
+    opacity: 1;
 }
 
 
@@ -886,6 +926,7 @@ div[id] {
 .profile-links a:hover, .profile-links p:hover {
     text-decoration: underline;
     text-underline-offset: 4px;
+    text-decoration-color: #121113;
 }
 
 
@@ -1015,6 +1056,35 @@ div[id] {
     font-size: 30px;
 }
 
+.gallerynav-button {
+    position: relative;
+    display: inline-block;
+    width: fit-content;
+    text-decoration: none;
+}
+
+.gallerynav-button::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 3px;
+    background-color: #121113; /* Underline colour */
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* Fade in on hover */
+.gallerynav-button:hover::after {
+    opacity: 0.3;
+}
+
+/* Keep underline on the active gallery tab */
+.gallerynav-button.active::after {
+    opacity: 1;
+}
+
 .concept-charnav {
     flex-shrink: 0;
     position: sticky;
@@ -1023,6 +1093,7 @@ div[id] {
     max-height: calc(100vh - var(--navbar-h) - 40px);
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
     gap: 30px;
     grid-column: 1;
     padding: 0 80px 40px 110px;
@@ -1030,10 +1101,6 @@ div[id] {
     scrollbar-width: none;
 }
 
-.gallery-nav a.active, .concept-charnav a.active {
-    text-decoration: underline;
-    text-underline-offset: 10px;
-}
 
 .gallery-page {
     display: none;
