@@ -179,8 +179,6 @@ li {
     color: #121113;
 }
 
-
-
 .center-img {
     display: block;
     margin: auto;
@@ -1242,6 +1240,72 @@ div[id] {
 
 .colourscript-img img {
     width: 1200px;
+}
+
+/* ABOUT US */
+
+.aboutus-content {
+    margin: 0px 110px 500px 110px;
+}
+
+.aboutus-placeholder1 {
+    text-align: center;
+}
+
+.aboutus-placeholder1 img {
+    width: 100%;
+    height: 472px;
+    margin-bottom: 50px;
+}
+
+.aboutus-behind p{
+    font-size: 20px;
+    line-height: normal;
+}
+
+.aboutus-h2 {
+    font-size: 50px;
+    min-width: 270px;
+}
+
+.ourteam-container {
+    margin: 200px 0px;
+    display: flex;
+    gap: 20px;
+}
+
+.ourteam-img {
+    width: 100%;
+}
+
+.ourteam-img img {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.mei-quote {
+    font-family: "Mansalva", sans-serif;
+    font-size: 23px;
+    text-align: center;
+    color: #121113;
+}
+
+.mei-signature-black {
+    width: 260px;
+    display: block;
+    margin: 50px auto -20px;
+}
+
+.aboutus-h3 {
+    text-align: center;
+    margin-left: 40px;
+    color: #BBBBBB;
+}
+
+.thefilm-container img {
+    width: 100%;
+    height: 480px;
+    margin-bottom: 30px;
 }
 
 /* FOOTER */
