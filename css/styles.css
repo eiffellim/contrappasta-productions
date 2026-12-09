@@ -1185,6 +1185,20 @@ div[id] {
     margin: 30px 0px 100px;
 }
 
+/* PROP DESIGN */
+
+.propdes-img {
+    text-align: center;
+    mix-blend-mode: multiply;
+    text-align: center;
+    margin: 120px 0px 500px 0px;
+}
+
+.propdes-img img {
+    width: 1000px;
+    margin-bottom: 50px;
+}
+
 /* FOOTER */
 
 footer {
