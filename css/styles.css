@@ -1308,6 +1308,25 @@ div[id] {
     margin-bottom: 30px;
 }
 
+/* CONTACTS */
+
+.contact-h1 {
+    margin: 180px 20px 30px 110px;
+    font-family: "Nunito", sans-serif;
+    text-align: left;
+    font-size: 66px;
+    font-weight: 700;
+}
+
+.contact-header {
+    display: flex;
+    align-items: center;
+}
+
+.contact-icon1 {
+    
+}
+
 /* FOOTER */
 
 footer {
