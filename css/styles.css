@@ -1160,6 +1160,7 @@ div[id] {
 
 .concept-charnav-content img {
     margin-bottom: 50px;
+    max-width: 1000px;
 }
 
 .design-cred {
