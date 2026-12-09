@@ -23,10 +23,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
         if (button) button.classList.add("active");
 
-        // Wait for the browser to display the page
         requestAnimationFrame(() => {
+
             window.prepareFadeIns(selectedPage);
             ScrollTrigger.refresh();
+
+            // Scroll to the top of the gallery content
+            document.querySelector(".gallery-content").scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+
         });
 
         return false;
@@ -47,8 +54,16 @@ document.addEventListener("DOMContentLoaded", () => {
         if (button) button.classList.add("active");
 
         requestAnimationFrame(() => {
+
             window.prepareFadeIns(selectedCharacter);
             ScrollTrigger.refresh();
+
+            // Scroll to the top of the character content
+            document.querySelector(".concept-charnav-content").scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+
         });
 
         return false;
@@ -77,7 +92,6 @@ document.addEventListener("DOMContentLoaded", () => {
     requestAnimationFrame(() => {
 
         window.prepareFadeIns(document);
-
         ScrollTrigger.refresh();
 
     });

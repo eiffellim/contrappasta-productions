@@ -1042,6 +1042,11 @@ div[id] {
     transition: color 0.3s ease;
 }
 
+.gallery-content,
+.concept-charnav-content {
+    scroll-margin-top: 250px;
+}
+
 .gallery-h2 {
     font-family: "Poppins", sans-serif;
     font-size: 18px;
