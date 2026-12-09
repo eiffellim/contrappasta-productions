@@ -1,92 +1,85 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    // MAIN GALLERY NAVIGATION
-    window.showPage = function(pageName, clickedLink) {
+    // MAIN GALLERY TABS
+    const galleryPages = document.querySelectorAll(".gallery-page");
+    const galleryButtons = document.querySelectorAll(".gallery-nav .gallerynav-button");
 
-        const pages = document.querySelectorAll(
-            ".gallery-content > .gallery-page"
-        );
+    // CHARACTER TABS
+    const characterPages = document.querySelectorAll(".character-page");
+    const characterButtons = document.querySelectorAll(".concept-charnav .gallerynav-button");
 
-        const links = document.querySelectorAll(
-            ".gallery-nav a"
-        );
 
-        // Hide all main pages
-        pages.forEach(page => {
-            page.classList.remove("active");
-        });
+    // Show gallery page
+    window.showPage = function(pageId, button) {
 
-        // Reset main navigation
-        links.forEach(link => {
-            link.classList.remove("active");
-        });
+        const selectedPage = document.getElementById(pageId);
+        if (!selectedPage) return false;
 
-        const selectedPage = document.getElementById(pageName);
+        galleryPages.forEach(page => page.classList.remove("active"));
+        galleryButtons.forEach(btn => btn.classList.remove("active"));
 
-        if (!selectedPage) return;
-
-        // Show selected main page
         selectedPage.classList.add("active");
 
-        if (clickedLink) {
-            clickedLink.classList.add("active");
-        }
+        if (button) button.classList.add("active");
 
-        if (window.ScrollTrigger) {
+        // Wait for the browser to display the page
+        requestAnimationFrame(() => {
+            window.prepareFadeIns(selectedPage);
             ScrollTrigger.refresh();
-        }
+        });
+
+        return false;
     };
 
 
-    // CHARACTER SUB-NAVIGATION
-    window.showCharacter = function(pageName, clickedLink) {
+    // Show character page
+    window.showCharacter = function(characterId, button) {
 
-        const characterPages = document.querySelectorAll(
-            "#gallery-default .character-page"
-        );
+        const selectedCharacter = document.getElementById(characterId);
+        if (!selectedCharacter) return false;
 
-        const characterLinks = document.querySelectorAll(
-            ".concept-charnav a"
-        );
+        characterPages.forEach(page => page.classList.remove("active"));
+        characterButtons.forEach(btn => btn.classList.remove("active"));
 
-        // Hide all character content
-        characterPages.forEach(page => {
-            page.classList.remove("active");
-        });
-
-        // Reset character navigation
-        characterLinks.forEach(link => {
-            link.classList.remove("active");
-        });
-
-        const selectedCharacter = document.getElementById(pageName);
-
-        if (!selectedCharacter) return;
-
-        // Show selected character
         selectedCharacter.classList.add("active");
 
-        if (clickedLink) {
-            clickedLink.classList.add("active");
-        }
+        if (button) button.classList.add("active");
 
-        if (window.ScrollTrigger) {
+        requestAnimationFrame(() => {
+            window.prepareFadeIns(selectedCharacter);
             ScrollTrigger.refresh();
-        }
+        });
+
+        return false;
     };
 
 
-    // DEFAULT MAIN PAGE: CHARACTERS
-    showPage(
-        "gallery-default",
-        document.querySelector(".gallery-nav a")
-    );
+    // ACTIVATE DEFAULT GALLERY
+    const defaultGallery = document.getElementById("gallery-default");
 
-    // DEFAULT CHARACTER: EVE
-    showCharacter(
-        "concept-eve",
-        document.querySelector(".concept-charnav a")
-    );
+    if (defaultGallery) {
+        defaultGallery.classList.add("active");
+        galleryButtons[0]?.classList.add("active");
+    }
+
+
+    // ACTIVATE DEFAULT CHARACTER
+    const defaultCharacter = document.getElementById("concept-eve");
+
+    if (defaultCharacter) {
+        defaultCharacter.classList.add("active");
+        characterButtons[0]?.classList.add("active");
+    }
+
+
+    // INITIALISE ANIMATIONS AFTER DEFAULT PAGES ARE VISIBLE
+    requestAnimationFrame(() => {
+
+        window.prepareFadeIns(document);
+
+        ScrollTrigger.refresh();
+
+    });
 
 });
